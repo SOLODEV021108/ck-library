@@ -1,5 +1,7 @@
 # Deployment
 
+The public site is configured at `https://solodev021108.github.io/ck-library/` and uses the GitHub Actions publishing source.
+
 ## GitHub Pages
 
 1. Push this project to a repository named `ck-library` on branch `main`.

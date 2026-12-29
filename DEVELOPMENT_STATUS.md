@@ -27,7 +27,8 @@ Updated: 2026-12-29
 - Device-local TXT, EPUB, and browser-native PDF reading; local saved-book shelf.
 - Remaining: persistent progress, themes/TOC/bookmarks/notes, audiobook playback, user lists, listening history, and Supabase sync.
 
-## Phase 9–10: quality and deployment — local checks complete, external setup pending
+## Phase 9–10: quality and deployment — local checks complete, Pages configured
 
 - CI and Pages workflows are defined; production build, four provider tests, lint, and npm audit pass locally.
-- Pages settings, repository creation, Supabase project credentials, Google OAuth credentials, migration application, and live deployment require the new public repository and external project configuration.
+- Public GitHub Pages site is configured at `https://solodev021108.github.io/ck-library/`; deployment verification is pending the branch workflow run.
+- Supabase project credentials, Google OAuth credentials, and migration application remain external setup items.
